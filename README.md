@@ -1,13 +1,13 @@
 # Ryan Watt
 
-Senior Account Manager at [Kaltura](https://corp.kaltura.com), where I sell applied AI and video software to large companies. I live in Brooklyn and spend most of my free time running or looking at art. Site: [ryanwatt.ca](https://ryanwatt.ca)
+Senior Account Manager at [Kaltura](https://corp.kaltura.com), where I sell applied AI and video software to large companies. I build my own tools with Claude Code, designed so the AI drafts and a person approves. I live in Brooklyn. Site: [ryanwatt.ca](https://ryanwatt.ca)
 
 ## Featured
 
-| Project | What it does |
+| Project | What it is |
 |---|---|
-| [Art Moves](https://github.com/ryanbwatt/art-moves) | A free weekly brief on notable auction sales in art and luxury, written for readers who know finance and are new to the art market. Every sale is a sourced row in a published dataset, and I edit and approve each issue before it goes out. Live at [art-moves.pages.dev](https://art-moves.pages.dev/). |
-| [Account Command Center](https://github.com/ryanbwatt/account-command-center) | The Claude Code workspace I built for managing enterprise accounts. It pulls Salesforce, call notes and usage data into account briefs, usage audits and forecast prep. It reads by default: every Salesforce change is shown to me as a before/after diff before it is written, and customer emails are saved as drafts for me to send. Published with customer and company details removed. |
-| [ryanwatt.ca](https://ryanwatt.ca) | My personal site. Static pages, hand-written CSS, one dependency. |
+| [Account Command Center](https://github.com/ryanbwatt/account-command-center) | The Claude Code workspace that runs my account admin: briefs, usage audits, forecast prep. Salesforce writes are owner-checked, limited to an allowlist of fields, and shown to me as a before/after diff before anything is written. Customer email is draft-only. Published with customer and company details removed. |
+| [Art Moves](https://github.com/ryanbwatt/art-moves) | A free weekly brief on notable auction sales, for readers who know finance and are new to art. An AI pipeline researches and drafts, a validator checks every row against a published dataset, and I edit and approve each issue. Live at [art-moves.pages.dev](https://art-moves.pages.dev/). |
+| [ryanwatt.ca](https://github.com/ryanbwatt/ryanbwatt.com) | My personal site. Static pages, hand-written CSS, one dependency, with the reasoning in DECISIONS.md. |
 
-[LinkedIn](https://www.linkedin.com/in/ryanwattny/) · [Instagram](https://www.instagram.com/ryanwatt.ca/) · [ryanwatt.ca](https://ryanwatt.ca)
+[LinkedIn](https://www.linkedin.com/in/ryanwattny/) · [ryanwatt.ca](https://ryanwatt.ca)
